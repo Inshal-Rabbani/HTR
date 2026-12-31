@@ -11,6 +11,8 @@ How much of a handwritten character can a classifier still read after reconstruc
 
 ## Explore the data
 
+[![HTR dashboard comparing original, top 32 and bottom 32 Urdu reconstructions with test accuracy](preview.jpg)](https://inshal-rabbani.github.io/HTR/)
+
 Run `python test_dashboard.py` to compare every plotted accuracy with the underlying runs, verify count-matched averages and check the reported mean-gap rank tests. This uses the Python standard library. The dashboard reads the archived tables directly. Run `python -m http.server 8000 --bind 127.0.0.1` and visit [the local dashboard](http://127.0.0.1:8000/).
 
 ## Experiment 1 · Does the selection rule matter?
