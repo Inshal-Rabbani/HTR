@@ -1,6 +1,6 @@
 ![HTR · Pixel Variance and Handwritten Character Recognition · 23,992 images · Urdu, Arabic and Central Kurdish](overview.png)
 
-[Reproduce the experiments](#reproduce-the-experiments) · [Run settings](results/run.json) · [Check the results](verify_results.py)
+[**Explore the results ↗**](https://inshal-rabbani.github.io/HTR/) · [Reproduce the experiments](#reproduce-the-experiments) · [Run settings](results/run.json) · [Check the results](verify_results.py)
 
 **Pixel Variance and Handwritten Character Recognition in Urdu, Arabic, and Central Kurdish**  
 National University of Technology, Islamabad
@@ -8,6 +8,10 @@ National University of Technology, Islamabad
 How much of a handwritten character can a classifier still read after reconstruction? We tested two ways of choosing PCA components, then compared five encoders to see whether their feature alignment predicted classification error.
 
 [Read the final paper (PDF)](paper/HTR_Research_Paper_F24607109.pdf) · [Executed notebook](HTR_NonLatin_Experiments_v3_Executed.ipynb) · [Results](results/) · [Earlier Word draft](paper/HTR_Research_Paper_F24607109.docx)
+
+## Explore the data
+
+Run `python test_dashboard.py` to compare every plotted accuracy with the underlying runs, verify count-matched averages and check the reported mean-gap rank tests. This uses the Python standard library. The dashboard reads the archived tables directly. Run `python -m http.server 8000 --bind 127.0.0.1` and visit [the local dashboard](http://127.0.0.1:8000/).
 
 ## Experiment 1 · Does the selection rule matter?
 

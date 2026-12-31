@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handwriting under PCA · Inshal Rabbani & team</title><link rel="stylesheet" href="lab.css">
+<style>
+#glyphs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px;text-align:center}
+canvas{background:white;border-radius:10px;width:100%;display:block;margin-bottom:8px}
+#glyphs small{display:block;font-size:12px}#glyphs strong{font-size:14px}
+#bars{margin-top:19px}.meter{height:12px;border-radius:4px;background:#29384e;margin:5px 0 15px;overflow:hidden}.meter i{display:block;height:100%;border-radius:4px}
+#bars .row{gap:3px;font-size:14px}#bars strong{font-size:18px}
+#insight{margin-top:14px;padding:15px;background:#08131f;border-radius:10px;font-size:15px;color:#d8e5f3}
+#methods{margin-top:20px}#methods .split{align-items:center}
+#methods .split p{max-width:46ch;margin-top:12px}
+@media(max-width:450px){#bars span{font-size:12px}#glyphs{gap:6px}#glyphs small{font-size:11px}}
+</style></head><body>
+<nav><a href="https://inshal-rabbani.github.io/">← Inshal Rabbani</a><span>HTR &nbsp; / &nbsp; NUTECH</span><a href="https://github.com/Inshal-Rabbani/HTR">Repository ↗</a></nav>
+<header><span class="k">Computer vision &nbsp; / &nbsp; 23,992 character images</span><h1>How much handwriting survives?</h1>
+<p>Keep the same number of PCA components, then try matching the amount of variance instead. Watch what happens to recognition accuracy.</p></header>
+<div class="row"><div class="group" id="lang" aria-label="Dataset"><button aria-pressed="true">Urdu</button><button aria-pressed="false">Arabic</button><button aria-pressed="false">Central Kurdish</button></div>
+<div class="group" id="mode"><button aria-pressed="true">32 components</button><button aria-pressed="false">Match variance</button></div></div>
+<div class="split"><section class="panel"><span class="k">01 &nbsp; / &nbsp; Reconstructed pixels</span><h2 id="sample">One character, three views</h2>
+<div id="glyphs"></div><p class="note" id="caption"></p>
+<div id="extra" class="row" style="margin-top:12px"><label for="target">Variance target</label><select id="target" disabled></select></div>
+</section>
+<section class="panel"><span class="k">02 &nbsp; / &nbsp; Test set</span><h2>Recognition accuracy</h2><div id="bars" aria-live="polite">Loading published results…</div><p id="insight"></p></section></div>
+<small id="context"></small>
+<section class="panel" id="methods"><span class="k">03 &nbsp; / &nbsp; Frozen encoders</span><div class="split"><div><h2>Does the R² gap predict error?</h2><p id="best"></p><p>Gap = R² for the top components − R² for the bottom components. The gap is averaged across five variance targets. Each encoder gave Spearman’s ρ = +0.50 across three datasets, with exact p = 1.00. That is too little evidence to claim a reliable relationship.</p></div>
+<table><thead><tr><th>Encoder</th><th>Mean gap</th><th>Probe error ↓</th></tr></thead><tbody id="scores"></tbody></table></div></section>
+<p class="note">One fixed split, three training seeds. Each reconstruction has a separately trained CNN. Scores measure isolated character classification, not text-line error rates. The displayed samples illustrate the input, not individual predictions.</p>
+<footer><a href="paper/HTR_Research_Paper_F24607109.pdf">Research paper ↗</a><a href="https://github.com/Inshal-Rabbani/HTR/blob/main/HTR_NonLatin_Experiments_v3_Executed.ipynb">Executed notebook ↗</a><a href="https://github.com/Inshal-Rabbani/HTR/tree/main/results">Results and settings ↗</a></footer>
+<script src="dashboard.js"></script></body></html>
