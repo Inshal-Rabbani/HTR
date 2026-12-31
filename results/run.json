@@ -1,0 +1,42 @@
+{
+  "runtime": "Local IPython",
+  "device": "cpu",
+  "python": "3.12.16",
+  "torch": "2.6.0+cpu",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "scipy": "1.17.0",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "sampling_seed": 2026,
+  "train_limit": 6400,
+  "test_limit": 1600,
+  "cnn_epochs": 8,
+  "ssl_epochs": 15,
+  "batch": 256,
+  "ridge_alpha": 10.0,
+  "test1": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "test2": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "sources": {
+    "Urdu": "hazrat/uhat-urdu-handwritten-text-dataset",
+    "Arabic": "mloey1/ahcd1",
+    "Kurdish": "rebinma/central-kurdish-handwritten-characters"
+  }
+}
