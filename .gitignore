@@ -1,0 +1,11 @@
+/data/
+/htr_results/
+*.zip
+*.pth
+*.pt
+.venv/
+.env
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+kaggle.json

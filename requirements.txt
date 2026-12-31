@@ -1,0 +1,12 @@
+# Original runtime recorded in results/run.json
+torch==2.6.0
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+pandas
+matplotlib
+Pillow
+threadpoolctl
+ipython
+ipykernel
+jupyterlab
