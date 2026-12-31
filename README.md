@@ -1,8 +1,11 @@
-# HTR · Pixel Variance and Handwritten Character Recognition
+![HTR · Pixel Variance and Handwritten Character Recognition · 23,992 images · Urdu, Arabic and Central Kurdish](overview.png)
 
-**Urdu, Arabic, and Central Kurdish** · National University of Technology, Islamabad
+[Reproduce the experiments](#reproduce-the-experiments) · [Run settings](results/run.json) · [Check the results](verify_results.py)
 
-We studied which patterns help identify isolated handwritten characters in Urdu, Arabic and Central Kurdish. Two experiments on **23,992 images** tested how well characters survive PCA reconstruction and how well encoder features predict recognition performance.
+**Pixel Variance and Handwritten Character Recognition in Urdu, Arabic, and Central Kurdish**  
+National University of Technology, Islamabad
+
+How much of a handwritten character can a classifier still read after reconstruction? We tested two ways of choosing PCA components, then compared five encoders to see whether their feature alignment predicted classification error.
 
 [Read the final paper (PDF)](paper/HTR_Research_Paper_F24607109.pdf) · [Executed notebook](HTR_NonLatin_Experiments_v3_Executed.ipynb) · [Results](results/) · [Earlier Word draft](paper/HTR_Research_Paper_F24607109.docx)
 
